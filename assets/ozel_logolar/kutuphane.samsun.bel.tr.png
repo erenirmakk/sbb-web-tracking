@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 39.09 33.7">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #437eb4;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill-rule: evenodd;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #4a9d85;
+      }
+
+      .cls-3 {
+        fill: #b04434;
+      }
+
+      .cls-4 {
+        fill: #ddc06c;
+      }
+
+      .cls-5 {
+        fill: #f5eab6;
+      }
+
+      .cls-6 {
+        fill: #91c9b8;
+      }
+
+      .cls-7 {
+        fill: #8db3c8;
+      }
+
+      .cls-8 {
+        fill: #5594cd;
+      }
+
+      .cls-9 {
+        fill: #5ab59a;
+      }
+
+      .cls-10 {
+        fill: #d45745;
+      }
+
+      .cls-11 {
+        fill: #a6c7d1;
+      }
+
+      .cls-12 {
+        fill: #ea817a;
+      }
+
+      .cls-13 {
+        fill: #edd56f;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="Page-1">
+      <g id="_046---Books" data-name="046---Books">
+        <rect id="Rectangle" class="cls-8" y="6.74" width="8.09" height="26.96" rx="1.35" ry="1.35"/>
+        <path id="Rectangle-2" data-name="Rectangle" class="cls-7" d="m0,10.11h8.09v20.22H0V10.11Z"/>
+        <rect id="Rectangle-3" data-name="Rectangle" class="cls-8" x="31" y="6.74" width="8.09" height="26.96" rx="1.35" ry="1.35"/>
+        <path id="Rectangle-4" data-name="Rectangle" class="cls-7" d="m31,10.11h8.09v20.22h-8.09V10.11Z"/>
+        <rect id="Rectangle-5" data-name="Rectangle" class="cls-13" x="22.91" y="2.02" width="8.09" height="31.67" rx="1.35" ry="1.35"/>
+        <path id="Rectangle-6" data-name="Rectangle" class="cls-5" d="m22.91,5.39h8.09v24.94h-8.09V5.39Z"/>
+        <rect id="Rectangle-7" data-name="Rectangle" class="cls-9" x="8.09" width="6.74" height="33.7" rx="1.35" ry="1.35"/>
+        <path id="Rectangle-8" data-name="Rectangle" class="cls-2" d="m8.09,3.37h6.74v26.96h-6.74V3.37Z"/>
+        <path id="Rectangle-9" data-name="Rectangle" class="cls-6" d="m8.09,6.74h6.74v20.22h-6.74V6.74Z"/>
+        <rect id="Rectangle-10" data-name="Rectangle" class="cls-10" x="14.83" y="4.72" width="8.09" height="28.98" rx="1.35" ry="1.35"/>
+        <path id="Path" class="cls-1" d="m5.39,27.63c-.37,0-.67-.3-.67-.67v-13.48c0-.37.3-.67.67-.67s.67.3.67.67v13.48c0,.37-.3.67-.67.67Z"/>
+        <path id="Path-2" data-name="Path" class="cls-1" d="m2.7,24.94c-.37,0-.67-.3-.67-.67v-8.09c0-.37.3-.67.67-.67s.67.3.67.67v8.09c0,.37-.3.67-.67.67Z"/>
+        <path id="Path-3" data-name="Path" class="cls-3" d="m20.22,9.44h-2.7c-.37,0-.67-.3-.67-.67s.3-.67.67-.67h2.7c.37,0,.67.3.67.67s-.3.67-.67.67Z"/>
+        <path id="Path-4" data-name="Path" class="cls-3" d="m20.22,12.13h-2.7c-.37,0-.67-.3-.67-.67s.3-.67.67-.67h2.7c.37,0,.67.3.67.67s-.3.67-.67.67Z"/>
+        <circle id="Oval" class="cls-12" cx="18.87" cy="28.98" r="1.35"/>
+        <circle id="Oval-2" data-name="Oval" class="cls-11" cx="35.04" cy="26.28" r="1.35"/>
+        <path id="Path-5" data-name="Path" class="cls-2" d="m11.46,24.26c-.37,0-.67-.3-.67-.67v-13.48c0-.37.3-.67.67-.67s.67.3.67.67v13.48c0,.37-.3.67-.67.67Z"/>
+        <path id="Path-6" data-name="Path" class="cls-1" d="m36.39,14.15h-2.7c-.37,0-.67-.3-.67-.67s.3-.67.67-.67h2.7c.37,0,.67.3.67.67s-.3.67-.67.67Z"/>
+        <path id="Path-7" data-name="Path" class="cls-1" d="m36.39,16.85h-2.7c-.37,0-.67-.3-.67-.67s.3-.67.67-.67h2.7c.37,0,.67.3.67.67s-.3.67-.67.67Z"/>
+        <g>
+          <path id="Path-8" data-name="Path" class="cls-4" d="m28.31,25.61c-.37,0-.67-.3-.67-.67v-13.48c0-.37.3-.67.67-.67s.67.3.67.67v13.48c0,.37-.3.67-.67.67Z"/>
+          <path id="Path-9" data-name="Path" class="cls-4" d="m25.61,22.91c-.37,0-.67-.3-.67-.67v-8.09c0-.37.3-.67.67-.67s.67.3.67.67v8.09c0,.37-.3.67-.67.67Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
